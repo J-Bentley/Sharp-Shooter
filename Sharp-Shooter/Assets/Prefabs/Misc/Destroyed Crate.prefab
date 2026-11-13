@@ -323,10 +323,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6b57b25559e7f27488f8f1f769577b59, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  chanceOfAmmoDrop: 1
+  droppedAmmoPickupPrefab: {fileID: 5247248352078418783, guid: 3c659ac570de28e4fb6fbd2d01fc0234, type: 3}
   destroyPeicesTimer: 3
-  explosionForce: 2
-  explosionRadius: 5
-  upwardsModifier: 2
 --- !u!1 &6079822541919255416
 GameObject:
   m_ObjectHideFlags: 0

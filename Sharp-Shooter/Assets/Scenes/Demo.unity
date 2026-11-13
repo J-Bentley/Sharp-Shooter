@@ -2016,7 +2016,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: fe1de5974b621794fafe3304d0c20665, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 33aa7717c899dfe418723e779e6ba1de, type: 2}
   m_BuildHeightMesh: 0
 --- !u!114 &264791152
 MonoBehaviour:
@@ -2048,7 +2048,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.5
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: cbb7b7c1890e3f94a9ef0ec1f452e441, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 19d07fcf5d8519f49932186c772477a3, type: 2}
   m_BuildHeightMesh: 0
 --- !u!114 &264791153
 MonoBehaviour:
@@ -2080,7 +2080,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.1
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: d742c5c4d2883024f98a28c564b0f5c2, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 69bd69f65d41f8a449f9ba147f63eb37, type: 2}
   m_BuildHeightMesh: 0
 --- !u!1 &295632444
 GameObject:
@@ -9592,9 +9592,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 53077539}
     m_Modifications:
+    - target: {fileID: 3554347404031715234, guid: 4f1c2ada62713714eb9878da9ed69644, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6659322525884925026, guid: 4f1c2ada62713714eb9878da9ed69644, type: 3}
       propertyPath: m_Name
       value: GeneratorLight (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7545389666083895343, guid: 4f1c2ada62713714eb9878da9ed69644, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7592282930601246855, guid: 4f1c2ada62713714eb9878da9ed69644, type: 3}
       propertyPath: m_LocalPosition.x
@@ -9886,6 +9894,13 @@ MonoBehaviour:
     GateFit: 2
     FocusDistance: 10
     m_SensorSize: {x: 1, y: 1}
+    Iso: 200
+    ShutterSpeed: 0.005
+    Aperture: 16
+    BladeCount: 5
+    Curvature: {x: 2, y: 11}
+    BarrelClipping: 0.25
+    Anamorphism: 0
   m_Transitions:
     m_BlendHint: 3
     m_InheritPosition: 0
