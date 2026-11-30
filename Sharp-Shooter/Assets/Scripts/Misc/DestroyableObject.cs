@@ -44,6 +44,9 @@ public class DestroyableObject : MonoBehaviour {
 
     IEnumerator Ignition()
     {
+        GetComponent<Rigidbody>().isKinematic = false; // for animated exploding barrels
+        transform.SetParent(null, true);
+
         ps = GetComponentInChildren<ParticleSystem>();
         ps.Play();
         yield return new WaitForSeconds(explosionDelay);

@@ -28,7 +28,7 @@ Material:
   - _EMISSION
   - _RECEIVE_SHADOWS_OFF
   m_InvalidKeywords: []
-  m_LightmapFlags: 1
+  m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: 2000
@@ -135,7 +135,7 @@ Material:
     m_Colors:
     - _BaseColor: {r: 1, g: 0.32156864, b: 0, a: 1}
     - _Color: {r: 1, g: 0.3215686, b: 0, a: 1}
-    - _EmissionColor: {r: 1, g: 0.084376216, b: 0, a: 1}
+    - _EmissionColor: {r: 0.67244333, g: 0.07036011, b: 0.006512091, a: 1}
     - _EmissionColorUI: {r: 1, g: 0.22758618, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []
