@@ -36,9 +36,9 @@ public class Turret : MonoBehaviour {
     IEnumerator FireRoutine() {
         while (true) {
 
+            yield return new WaitForSeconds(fireRate);
+            
             if (playerTargetPoint != null) {
-
-                yield return new WaitForSeconds(fireRate);
 
                 // Check line of sight
                 Vector3 direction = playerTargetPoint.position - projectileSpawnPoint.position;

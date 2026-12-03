@@ -132,10 +132,10 @@ GameObject:
   - component: {fileID: 9111343981384754287}
   - component: {fileID: 8864920278335773586}
   - component: {fileID: 3000733177695752234}
+  - component: {fileID: 5134404668639055618}
   - component: {fileID: 9021086996177293868}
   - component: {fileID: 5428121740832792374}
   - component: {fileID: 5231355201907875995}
-  - component: {fileID: 4096145500090730211}
   m_Layer: 8
   m_Name: Dropped Ammo Pickup
   m_TagString: Pickups
@@ -172,8 +172,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rotationSpeed: 0
-  minAmmoAmount: 1
-  maxAmmoAmount: 2
+  minAmmoAmount: 4
+  maxAmmoAmount: 6
 --- !u!135 &3000733177695752234
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -193,7 +193,28 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Radius: 1
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!135 &5134404668639055618
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5247248352078418783}
+  m_Material: {fileID: 13400000, guid: 7e5e82ab0c8368e46a45d0401145bfb8, type: 2}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.25
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &9021086996177293868
 Rigidbody:
@@ -205,7 +226,7 @@ Rigidbody:
   serializedVersion: 4
   m_Mass: 1
   m_Drag: 0
-  m_AngularDrag: 0.05
+  m_AngularDrag: 0
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
   m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
@@ -220,7 +241,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 0
-  m_Constraints: 80
+  m_Constraints: 0
   m_CollisionDetection: 0
 --- !u!82 &5428121740832792374
 AudioSource:
@@ -334,27 +355,6 @@ MonoBehaviour:
   chanceOfAmmoDrop: 0
   droppedAmmoPickupPrefab: {fileID: 0}
   destroyPeicesTimer: 10
---- !u!65 &4096145500090730211
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5247248352078418783}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 8
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!1 &5560442661917593765
 GameObject:
   m_ObjectHideFlags: 0

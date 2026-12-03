@@ -88,7 +88,7 @@ public class GameManager : MonoBehaviour {
     }
 
     public void QuitButton() {
-        Debug.Log("Cannot quit in the editor");
+        Debug.Log("Cannot quit in the editor :)");
         Application.Quit();
     }
 }
