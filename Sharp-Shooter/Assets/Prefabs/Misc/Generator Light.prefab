@@ -43,7 +43,7 @@ Light:
   m_Enabled: 1
   serializedVersion: 11
   m_Type: 0
-  m_Color: {r: 0.9811321, g: 0.9777015, b: 0.69882524, a: 1}
+  m_Color: {r: 0.4198113, g: 0.420911, b: 1, a: 1}
   m_Intensity: 50
   m_Range: 200
   m_SpotAngle: 179

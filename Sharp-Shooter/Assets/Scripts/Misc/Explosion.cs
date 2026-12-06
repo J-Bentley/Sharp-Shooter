@@ -14,6 +14,7 @@ public class Explosion : MonoBehaviour {
     [SerializeField] bool damageBarrel;
     [SerializeField] bool damageCrate;
 
+
     const string PLAYER_STRING = "Player";
 
     CinemachineImpulseSource impulseSource;
@@ -32,7 +33,7 @@ public class Explosion : MonoBehaviour {
     }
 
     void Explode() {
-        
+        PostProcessingController.Instance?.TriggerExplosionEffect();        
         impulseSource.GenerateImpulse();
         Collider[] hitColliders = Physics.OverlapSphere(transform.position, radius);
         HashSet<object> damaged = new HashSet<object>();

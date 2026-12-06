@@ -31,10 +31,10 @@ public class PlayerHealth : MonoBehaviour
     public void TakeDamage(int amount)
     {
         currentHealth -= amount;
-        AdjustShieldUI();
         audioSources[1].pitch = Random.Range(0.8f, 1.2f);
         audioSources[1].Play();
-
+        AdjustShieldUI();
+        PostProcessingController.Instance?.TriggerDamageEffect();
         if (currentHealth <= 0)
         {
             Death();
@@ -44,13 +44,14 @@ public class PlayerHealth : MonoBehaviour
     public void GetHealth(int amount)
     {
         currentHealth += amount;
+        AdjustShieldUI();
 
         if (currentHealth > startingHealth)
         {
             currentHealth = startingHealth;
         }
 
-        AdjustShieldUI();
+
     }
 
     void Death()

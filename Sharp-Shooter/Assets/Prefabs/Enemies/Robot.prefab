@@ -384,9 +384,7 @@ MonoBehaviour:
   startingHealth: 3
   explosionVFX: {fileID: 482406643162879726, guid: 2a789e7270d39f042b71fccbdc2e1558, type: 3}
   destroyedObjectPrefab: {fileID: 8755729791273575312, guid: 283983664fd261a4598aef052c8505ed, type: 3}
-  droppedAmmoPickupPrefab: {fileID: 5247248352078418783, guid: 3c659ac570de28e4fb6fbd2d01fc0234, type: 3}
   healthbar: {fileID: 1906079976643758594}
-  chanceOfAmmoDrop: 1
 --- !u!114 &2427713361420467628
 MonoBehaviour:
   m_ObjectHideFlags: 0

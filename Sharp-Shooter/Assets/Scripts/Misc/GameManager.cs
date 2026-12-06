@@ -2,6 +2,8 @@ using StarterAssets;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Rendering;
+using UnityEngine.Rendering.Universal;
 
 public class GameManager : MonoBehaviour {
 
@@ -57,6 +59,7 @@ public class GameManager : MonoBehaviour {
         AudioListener.pause = true;
         Time.timeScale = 0f;
         isPaused = true;
+        PostProcessingController.Instance?.EnableDepthOfField();
     }
 
     public void Unpause() {
@@ -66,6 +69,7 @@ public class GameManager : MonoBehaviour {
         AudioListener.pause = false;
         Time.timeScale = 1f;
         isPaused = false;
+        PostProcessingController.Instance?.DisableDepthOfField();  
     }
 
     public void AdjustEnemiesRemaining(int amount) {
